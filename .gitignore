@@ -1,0 +1,33 @@
+﻿# Gradle
+.gradle/
+build/
+**/build/
+/local.properties
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio
+.idea/
+*.iml
+*.hprof
+.gradle
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+*.apk
+*.ap_
+*.keystore
+*.jks
+*.log
+
+# IDE
+*.swp
+*~

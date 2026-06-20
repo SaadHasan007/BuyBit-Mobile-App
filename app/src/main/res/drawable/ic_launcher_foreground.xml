@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- "BB" text as BuyBit logo foreground -->
+
+    <!-- Letter B (left) -->
+    <!-- Vertical bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,28 L38,28 L38,80 L30,80 Z"/>
+    <!-- Top bump -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,28 Q56,28 56,42 Q56,54 38,54 Z"/>
+    <!-- Bottom bump -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M38,54 Q60,54 60,67 Q60,80 38,80 Z"/>
+
+    <!-- Letter B (right) -->
+    <!-- Vertical bar -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,28 L72,28 L72,80 L64,80 Z"/>
+    <!-- Top bump -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,28 Q90,28 90,42 Q90,54 72,54 Z"/>
+    <!-- Bottom bump -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,54 Q94,54 94,67 Q94,80 72,80 Z"/>
+
+    <!-- Small dot accent below -->
+    <path
+        android:fillColor="#FFD0B8"
+        android:pathData="M50,87 Q54,84 58,87 Q54,92 50,87 Z"/>
+</vector>

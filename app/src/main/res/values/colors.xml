@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notification_color">#FF6B35</color>
+    <color name="background">#0D1B2A</color>
+    <color name="primary">#FF6B35</color>
+</resources>
